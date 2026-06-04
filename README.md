@@ -9,6 +9,10 @@ An AI-native tool to extract data from Maharashtra (MSEDCL) electricity bills an
 - **Validate** extracted values with confidence scores
 - **Populate** Excel template while preserving all formulas
 - **Download** completed solar sizing workbook
+<img width="1914" height="1197" alt="Screenshot 2026-06-04 185023" src="https://github.com/user-attachments/assets/e4d91486-000f-4f41-a735-803e0f8de624" />
+<img width="1918" height="1184" alt="Screenshot 2026-06-04 185029" src="https://github.com/user-attachments/assets/0adc8885-75e1-4db7-b6fa-7493fe0230d4" />
+<img width="1919" height="1199" alt="Screenshot 2026-06-04 185034" src="https://github.com/user-attachments/assets/611591f8-22bd-4cc7-b723-c4d6992a4033" />
+
 
 ## Quick Start
 
