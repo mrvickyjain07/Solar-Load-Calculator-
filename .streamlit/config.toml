@@ -1,0 +1,14 @@
+[server]
+port = 8501
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+backgroundColor = "#030810"
+secondaryBackgroundColor = "#060D1A"
+textColor = "#EEF2FF"
+primaryColor = "#00C8FF"
+font = "sans serif"

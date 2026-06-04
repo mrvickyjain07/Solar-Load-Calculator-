@@ -1,0 +1,81 @@
+# Solar Load Calculator
+
+An AI-native tool to extract data from Maharashtra (MSEDCL) electricity bills and auto-populate a solar load calculation Excel template.
+
+## Features
+
+- **Upload** JPEG / PNG / PDF electricity bills
+- **Extract** 14+ fields using Google Gemini Vision AI
+- **Validate** extracted values with confidence scores
+- **Populate** Excel template while preserving all formulas
+- **Download** completed solar sizing workbook
+
+## Quick Start
+
+### 1. Clone / download this folder
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Set your API key
+```bash
+cp .env.example .env
+# Edit .env and set GEMINI_API_KEY=your_key_here
+```
+
+### 4. Run the app
+```bash
+streamlit run main.py
+```
+
+### 5. Open browser
+Navigate to `http://localhost:8501`
+
+## Project Structure
+
+```
+solar-load-calculator/
+├── src/
+│   ├── extraction/         # Gemini Vision + schema + OCR fallback
+│   ├── preprocessing/      # OpenCV image processing + PDF converter
+│   ├── validation/         # Field validators + confidence scoring
+│   ├── excel/              # openpyxl template loader + writer
+│   ├── ui/                 # Streamlit app + components
+│   └── utils/              # Config + logging
+├── templates/              # Excel template (template.xlsx)
+├── sample_bills/           # Sample MSEDCL bill images
+├── output/                 # Generated Excel files
+├── tests/                  # Unit + integration tests
+├── mapping.json            # Cell address configuration
+├── requirements.txt
+└── .env.example
+```
+
+## Cell Mapping (template.xlsx — Sheet "Pranay HOME")
+
+| Field | Consumer 1 | Consumer 2 |
+|-------|-----------|-----------|
+| Consumer Name | D1 | H1 |
+| Consumer No | D2 | H2 |
+| Fixed Charges | D3 | H3 |
+| Sanctioned Load | D4 | H4 |
+| Connection Type | D5 | H5 |
+| Monthly Units (rows 9-20) | D9:D20 | H9:H20 |
+| Latest Bill Amount | E20 | I20 |
+
+## Running Tests
+
+```bash
+pytest tests/ -v
+```
+
+## Tech Stack
+
+- Python 3.10+
+- Streamlit (UI)
+- Google Gemini Vision (AI extraction)
+- OpenCV + pdf2image (preprocessing)
+- openpyxl (Excel automation)
+- Pydantic (schema validation)

@@ -1,0 +1,56 @@
+=== GEMINI DEBUG RUN  2026-06-04 21:17:36.075221 ===
+Model: gemini-2.5-flash  |  File: Samplebill2.jpeg
+Image size: (1000, 1422)
+
+
+
+--- ATTEMPT 1 (full prompt) ---
+Length: 1616 chars  |  Duration: 20.22s
+
+{
+  "consumer_name": "SHRI MADHUSHAM ROOPCHAND KHOBRAGADE",
+  "consumer_number": "439320095567",
+  "meter_number": "08201154836",
+  "bill_date": "10-01-2026",
+  "due_date": "30-01-2026",
+  "billing_month": "January-2026",
+  "units_consumed": 25,
+  "previous_reading": 33674,
+  "current_reading": 33699,
+  "bill_amount": 1460.00,
+  "fixed_charges": 0.00,
+  "sanctioned_load": "3.30 KW",
+  "sanctioned_load_kw": 3.3,
+  "tariff_type": "90/LT I Res 1-Phase",
+  "address": "SHIWAJI NAGAR H.NO.214 TUMSAR TUMSAR 441912",
+  "monthly_history": [
+    {"month": "Feb-2025", "units": 99, "amount": null},
+    {"month": "Mar-2025", "units": 151, "amount": null},
+    {"month": "Apr-2025", "units": 258, "amount": null},
+    {"month": "May-2025", "units": 208, "amount": null},
+    {"month": "Jun-2025", "units": 262, "amount": null},
+    {"month": "Jul-2025", "units": 96, "amount": null},
+    {"month": "Aug-2025", "units": 86, "amount": null},
+    {"month": "Sep-2025", "units": 157, "amount": null},
+    {"month": "Oct-2025", "units": 146, "amount": null},
+    {"month": "Nov-2025", "units": 121, "amount": null},
+    {"month": "Dec-2025", "units": 38, "amount": null},
+    {"month": "Jan-2026", "units": 25, "amount": 1460.00}
+  ],
+  "confidence": {
+    "consumer_name": 0.98,
+    "consumer_number": 0.98,
+    "bill_date": 0.98,
+    "due_date": 0.98,
+    "units_consumed": 0.98,
+    "sanctioned_load": 0.98,
+    "tariff_type": 0.98,
+    "meter_number": 0.98,
+    "bill_amount": 0.98,
+    "address": 0.95,
+    "billing_month": 0.98,
+    "current_reading": 0.98,
+    "previous_reading": 0.98,
+    "monthly_history": 0.95
+  }
+}

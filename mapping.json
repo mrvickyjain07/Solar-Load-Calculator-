@@ -1,0 +1,42 @@
+{
+  "_comment": "Cell mapping for template.xlsx — Sheet: Pranay HOME",
+  "_consumer_columns": {
+    "consumer_1": "D",
+    "consumer_2": "H"
+  },
+  "_formula_cells_do_not_touch": [
+    "F20", "J20",
+    "D22", "E22", "F22", "G22", "H22", "I22", "J22",
+    "D23", "H23",
+    "D24", "H24",
+    "D25", "H25",
+    "D26", "H26",
+    "D29", "D30"
+  ],
+  "consumer_1": {
+    "consumer_name": "D1",
+    "consumer_number": "D2",
+    "fixed_charges": "D3",
+    "sanctioned_load": "D4",
+    "tariff_type": "D5",
+    "bill_amount": "E20"
+  },
+  "consumer_2": {
+    "consumer_name": "H1",
+    "consumer_number": "H2",
+    "fixed_charges": "H3",
+    "sanctioned_load": "H4",
+    "tariff_type": "H5",
+    "bill_amount": "I20"
+  },
+  "monthly_history": {
+    "_description": "12 rows of monthly data, rows 9 to 20. Consumer 1 units in column D, Consumer 2 units in column H",
+    "consumer_1_units_column": "D",
+    "consumer_2_units_column": "H",
+    "start_row": 9,
+    "end_row": 20,
+    "month_column_consumer_1": "C",
+    "month_column_consumer_2": "G",
+    "sr_no_column": "B"
+  }
+}
